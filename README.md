@@ -38,7 +38,10 @@ Since this project uses plain HTML, you do not need any servers or special softw
 
 ## 👤 Student Details
 <ul>
-  <li><b>Developer Name:</b> Harsh Peshwani</li>
-  <li><b>Batch / Roll Number:</b> 26TITPAY</li>
+  <li><b>Developer Name:</b> Harsh M. Peshwani</li>
+  <li>UNIVERSITY: CHARUSAT UNIVERSITY </li>  
+  <li>DEPARTMENT: INFORMATION TECHNOLOGY </li>
+  <li><b>STUDENT ID :</b> 26IT068</li>
+  <li>PRACTICAL 1 </li>
   <li><b>Submission Date:</b> August 2026</li>
 </ul>
